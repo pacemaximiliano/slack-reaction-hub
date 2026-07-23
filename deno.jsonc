@@ -1,0 +1,14 @@
+{
+  "lock": false,
+  "tasks": {
+    "start": "deno run -q --config=deno.jsonc --watch --allow-read --allow-write --allow-net --allow-env --allow-run=slack deno-slack-runtime/local-run.ts"
+  },
+  "imports": {
+    "deno-slack-sdk/": "https://deno.land/x/deno_slack_sdk@2.14.2/",
+    "deno-slack-api/": "https://deno.land/x/deno_slack_api@2.8.0/"
+  },
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true
+  }
+}
