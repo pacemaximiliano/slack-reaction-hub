@@ -1,9 +1,11 @@
-# Deno cache
-.deno/
+# Environment variables — never commit real tokens
+.env
 
-# Slack CLI local state
-.slack/apps.dev.json
-.slack/apps.json
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
 
 # Claude Code local settings
 .claude/
